@@ -1,1 +1,3 @@
-# Generator-Synchronization or parallel opration of alternator
+# Generator-Synchronization or parallel operation of alternator
+
+It's important
